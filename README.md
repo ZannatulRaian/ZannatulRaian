@@ -95,9 +95,9 @@ Relevant coursework: Software Engineering, Data Structures & Algorithms, Databas
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ZannatulRaian&show_icons=true&hide_rank=true&hide=contribs&theme=github_dark&border_radius=6" alt="GitHub Stats" height="170" />
+<img src="https://github-stats-extended.vercel.app/api?username=ZannatulRaian&show_icons=true&hide_rank=true&hide=contribs&theme=github_dark&border_radius=6" alt="GitHub Stats" height="170" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZannatulRaian&layout=compact&theme=github_dark&border_radius=6" alt="Top Languages" height="170" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZannatulRaian&layout=compact&theme=github_dark&border_radius=6" alt="Top Languages" height="170" />
 
 </div>
 
