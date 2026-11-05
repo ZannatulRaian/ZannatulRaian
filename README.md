@@ -61,14 +61,14 @@ I'm a Computer Science & Engineering student with experience building desktop, w
 
 ## 🚀 Featured Projects
 
-| Project                                                     | Description                                                                                                                                  | Tech                            |
-| ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
-| **UniSync** <br> *Jan 2026 - Present*                       | Cross-platform mobile app for students and faculty with authentication, announcements, chat, and resource sharing, backed by real-time data. | Flutter, Dart, Supabase         |
-| **CampusShare** <br> *Aug 2025 - Dec 2025*                  | Desktop platform for academic resource sharing with announcements, file sharing, and event management modules.                               | Java, Swing, PostgreSQL, SQLite |
-| **Elevator Simulation** <br> *May 2025 - Jun 2025*          | Multi-floor elevator simulation with animated movement, passenger scheduling, and real-time visualization.                                   | Java, Swing, AWT                |
-| **SecureVault** <br> *Jan 2025 - Mar 2025*                  | Password manager with AES-encrypted credential storage, available as both GUI and terminal versions.                                         | Java, AES Encryption            |
-| **Bookstore Management System** <br> *Aug 2024 - Oct 2024*  | CRUD web app with inventory management, search, pagination, and responsive Blade templates.                                                  | Laravel, PHP, MySQL             |
-| **Modern Java Chat Application** <br> *Mar 2024 - May 2024* | Multi-client real-time chat using sockets and multithreading for concurrent communication.                                                   | Java, Swing, Sockets            |
+| Project | Description | Tech |
+|---|---|---|
+| **UniSync** <br> *Jan 2026 - Present* | Cross-platform mobile app for students and faculty with authentication, announcements, chat, and resource sharing, backed by real-time data. | Flutter, Dart, Supabase |
+| **CampusShare** <br> *Aug 2025 - Dec 2025* | Desktop platform for academic resource sharing with announcements, file sharing, and event management modules. | Java, Swing, PostgreSQL, SQLite |
+| **Elevator Simulation** <br> *May 2025 - Jun 2025* | Multi-floor elevator simulation with animated movement, passenger scheduling, and real-time visualization. | Java, Swing, AWT |
+| **SecureVault** <br> *Jan 2025 - Mar 2025* | Password manager with AES-encrypted credential storage, available as both GUI and terminal versions. | Java, AES Encryption |
+| **Bookstore Management System** <br> *Aug 2024 - Oct 2024* | CRUD web app with inventory management, search, pagination, and responsive Blade templates. | Laravel, PHP, MySQL |
+| **Modern Java Chat Application** <br> *Mar 2024 - May 2024* | Multi-client real-time chat using sockets and multithreading for concurrent communication. | Java, Swing, Sockets |
 
 ---
 
@@ -95,14 +95,9 @@ Relevant coursework: Software Engineering, Data Structures & Algorithms, Databas
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZannatulRaian&show_icons=true&hide_rank=true&hide=contribs&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3&icon_color=58a6ff&border_color=30363d&border_radius=6">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ZannatulRaian&show_icons=true&hide_rank=true&hide=contribs&bg_color=ffffff&title_color=0969da&text_color=1f2328&icon_color=0969da&border_color=d0d7de&border_radius=6" height="170" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZannatulRaian&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3&icon_color=58a6ff&border_color=30363d&border_radius=6">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZannatulRaian&layout=compact&bg_color=ffffff&title_color=0969da&text_color=1f2328&icon_color=0969da&border_color=d0d7de&border_radius=6" height="170" />
-</picture>
+<img src="https://github-readme-stats.vercel.app/api?username=ZannatulRaian&show_icons=true&hide_rank=true&hide=contribs&theme=github_dark&border_radius=6" alt="GitHub Stats" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZannatulRaian&layout=compact&theme=github_dark&border_radius=6" alt="Top Languages" height="170" />
 
 </div>
 
