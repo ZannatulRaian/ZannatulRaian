@@ -28,11 +28,11 @@ Fourth-year B.Sc. in Computer Science & Engineering at Pundra University of Scie
 
 **Thesis**
 
-A multi-agent reinforcement learning architecture for intelligent trading with market coordination detection. The repo is private while it is in progress.
+A final-year research project in AI, currently in progress and not yet published. The repo is private for now.
 
 **Exploring**
 
-System design, scalable architectures, and how AI agents can work together.
+System design, scalable architectures, and applied AI.
 
 **Ask me about**
 
@@ -124,17 +124,9 @@ Everything public here is open source. Pinned repos are the best place to start.
 
 ## <a name="-research"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Research
 
-**Thesis: Multi-Agent RL Architecture for Intelligent Trading with Market Coordination Detection**
+**Final-year thesis (in progress)**
 
-My final-year thesis studies how to spot coordination between trading agents and use that signal to manage risk. The work includes:
-
-- A simulated exchange with a real limit order book, plus market makers and trader agents
-- A two-stage coordination detector trained on quotes and fills from that order book
-- Technical, news and quantitative agents feeding a DQN coordinator, with an adaptive risk manager
-- A dashboard that generates results tables automatically from experiment outputs
-- Paper trading only, with Dhaka Stock Exchange history for the real-market tests
-
-The code is private for now. Ask me about it and I'll happily explain it.
+I'm working on a thesis project in AI under faculty supervision. It hasn't been published yet, so I'm keeping the details private for now. Once it is out, I'll share the paper and code here.
 
 ## <a name="-github-stats"></a><img src="./profile/brand/bar.svg" height="22" alt=""> GitHub stats
 
